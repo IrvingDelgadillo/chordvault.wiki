@@ -1,1 +1,1 @@
-Welcome to the chordvault wiki!
+Welcome to the ChordVault wiki!
