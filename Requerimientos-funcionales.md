@@ -1,7 +1,5 @@
 # Requerimientos funcionales (RF)
 
-Cada requerimiento indica qué debe lograr el usuario y cómo se comprobará, sin imponer la tecnología. Las metas de negocio (N-01 a N-03) están definidas en la página [[Requisitos de negocio]].
-
 **Resumen de prioridades:** 8 altas, 4 medias y 1 baja.
 
 ## Cuenta y acceso
