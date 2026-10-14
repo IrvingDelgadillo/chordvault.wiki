@@ -1,2 +1,0 @@
-# Hardware (Servidores y Procesamiento)
-​Servidor de Procesamiento Musical Backend-GPU: Servidor dedicado o instancia en la nube (como AWS, GCP o Azure) equipado con GPU (ej. NVIDIA) para ejecutar modelos de Inteligencia Artificial / IA (como Omnizart, Basic Pitch de Spotify o Spleeter) encargados de la separación de fuentes (separar voz, guitarra, bajo, batería) y Transcripción Automática de Música (AMT).
